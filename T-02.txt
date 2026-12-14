@@ -1,0 +1,13 @@
+**Card Serial:** T-02
+
+**Title:** View Assigned Appointments
+
+**User Story:**
+
+As a veterinarian, I want to view my assigned appointments, so that I can prepare for consultations.
+
+**Acceptance Criteria:**
+
+1. The veterinarian can view their assigned appointments.
+2. Appointment dates are displayed.
+3. Pet information is available for each appointment.
