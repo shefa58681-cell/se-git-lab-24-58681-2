@@ -1,0 +1,23 @@
+Card Serial: T-01
+
+Title: Veterinarian Login
+
+User Story:
+
+As a veterinarian,
+I want to log in using my assigned credentials,
+So that I can access my authorized account.
+
+Acceptance Criteria:
+
+1. Valid veterinarian credentials are verified.
+2. The veterinarian can access their dashboard.
+3. Invalid credentials display an error message.
+
+
+
+## T-01: Veterinarian Login
+
+- Login using assigned credentials.
+- Verify veterinarian credentials.
+- Display an error for invalid credentials.
